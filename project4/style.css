@@ -1,0 +1,366 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.nav{
+    display: flex;
+    height: 80px;
+    width: 100%;
+    margin-top: 30px;
+    position: sticky;
+    top: 0px;
+    background-color: white;
+}
+.nav p{
+    font-size: 40px;
+    color: #c96d1d;
+    margin-left: 30px;
+    font-weight: 900;
+    
+}
+.nav nav{
+    margin-top: 15px;
+    margin-left: 300px;
+}
+.nav a{
+    padding-left: 50px;
+    font-size: x-large;
+    text-decoration: none;
+    color: #c96d1d;   
+}
+.nav a:hover{
+    text-decoration: underline;
+}
+#first{
+    margin-left: 300px;
+    margin-top: 8px;
+    height: 40px;
+    width:90px;
+    border-radius: 12px;
+    border: 1px solid rgb(3, 3, 3);
+}
+#first:hover{
+    border: 1px solid #c96d1d;
+    background-color: #c96d1d;
+}
+
+.main{
+    height: 550px;
+    width: 100%;
+    background-color: rgb(231, 231, 192);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+.image img{
+    height: 350px;
+    width: 600px;
+    margin-left: 50px;
+    margin-top: 75px;
+    border-radius: 10px;
+}
+.content{
+    width: 500px;
+    margin-top: 75px;
+    margin-left: 25px;
+}
+.content #one{
+    font-size: 50px;
+    font-weight: 700;
+}
+.content #two{
+    font-size: 60px;
+    font-weight: 900;
+    color: #c96d1d;
+}
+.content #about{
+    padding-top: 20px;
+    font-size: 20px;
+    color: rgb(143, 136, 136);
+
+}
+.content .one{
+    margin-top: 35px;
+    height: 50px;
+    width: 170px;
+    border-radius: 10px;
+    background-color: #c96d1d;
+    border: 1px solid #c96d1d;
+}
+.content .one:hover{
+    background-color: #f87705;
+}
+.content .two{
+    margin-top: 35px;
+    height: 50px;
+    width: 130px;
+    margin-left: 10px;
+    border-radius: 10px;
+}
+.content .two:hover{
+    background-color: #c96d1d;
+    border: 1px solid #c96d1d;
+}
+.content .article{
+    margin-top: 60px;
+    margin-left: 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    width: 300px;
+}
+.article .view{
+   font-size: 30px;
+   font-weight: bold;
+   color: #c96d1d;
+}
+.article .name{
+    color: rgb(143, 136, 136);
+}
+.article .box{
+    padding-left: 20px;
+    border-right: 2px solid rgb(116, 113, 113);
+    width: 100px;
+}
+.last{
+    height: 100px;
+    width: 100%;
+}
+/* .grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+} */
+.last button{
+    height: 100px;
+    width: 200px;
+}
+.container{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr ;
+    grid-template-rows: 1fr 1fr;
+}
+.project {
+    margin-top: 20px;
+    margin-bottom: 10px;
+    margin-left: 30px;
+  background-color: #fff;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  width: 350px;
+  height: 520px;
+  padding-top: 10px;
+}
+
+.project:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Card Image */
+.card-image {
+  position: relative;
+}
+
+.card-image img {
+  width: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.tag {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: #fef3c7;
+  color: #92400e;
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 4px 12px;
+  border-radius: 20px;
+}
+
+/* Card Content */
+.card-content {
+  padding: 20px;
+}
+
+.card-content .date {
+  font-size: 0.9rem;
+  color: #777;
+  margin-bottom: 8px;
+}
+
+.card-content h3 {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 12px;
+}
+
+.card-content .desc {
+  font-size: 0.95rem;
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 16px;
+}
+
+.read-more {
+  text-decoration: none;
+  color: #d97706;
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: color 0.2s ease;
+}
+
+.read-more:hover {
+  color: #b45309;
+}
+.but{
+    height: 100px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+.but button{
+    margin-bottom: 40px;
+    margin-top: 20px;
+    height: 45px;
+    width: 140px;
+    border-radius: 10px;
+    border: 2px solid #b45309;
+    color: #b45309;
+
+}
+.but button:hover{
+    background-color: #b45309;
+    color: white;
+}
+.about{
+    height: 500px;
+    width: 100%;
+    background-color: rgb(238, 238, 238);
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+}
+.section{
+    width: 600px;
+    margin-left: 30px;
+}
+.section .head{
+    font-size: 30px;
+    margin-top: 50px;
+    font-weight: 600;
+    margin-bottom: 40px;
+
+}
+.section .par{
+    font-size: 18px;
+    color: #777;
+    margin-bottom: 30px;
+}
+.section .about-button{
+    height: 35px;
+    width: 120px;
+    border: 1px solid #b45309;
+    border-radius: 10px;
+}
+.section .about-button:hover{
+    background-color: #92400e;
+    color: white;
+}
+.write{
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    margin-right: 20px;
+    border-radius: 10px;
+    margin-top: 50px;
+    width: 500px;
+    height: 200px;
+    background-color: white;
+ display: grid;
+ grid-template-rows: 1fr 1fr;
+ z-index: 1;
+}
+.write h3{
+    margin-top: 10px;
+    margin-left: 20px;
+    margin-bottom: 10px;
+}
+.writing{
+    /* margin-top: 30px; */
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+    gap: 5px;
+}
+.writing div{
+    margin-left: 10px;
+    margin-top: 10px;
+    border: 1px solid white;
+    background-color: #b9b4b4;
+    padding-left: 30px;
+    height: 30px;
+    padding-top: 5px;
+    margin-right: 10px;
+    border-radius: 10px;
+}
+.footer{
+margin-top: 100px;
+ height: 300px;
+ width: 100%;
+ background-color: #4e2a13;
+ display: grid;
+ grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+.fotbox{
+    margin-top: 30px;
+    margin-left: 40px;
+    padding-left: 10px;
+}
+.fotbox .circle{
+    margin-top: 5px;
+   display: grid;
+   grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+   width: 35px;
+   gap: 10px;
+}
+.circle div{
+    height: 30px;
+    width: 30px;
+    background-color: #747171;
+     border-radius: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.circle div p{
+    color: white;
+}
+.fotbox input{
+    margin-top: 10px;
+    height: 35px;
+    width: 90%;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid white;
+}
+.fotbox button{
+    height: 30px;
+    width: 90%;
+    margin-top: 20px;
+    border-radius: 10px;
+    border: 1px solid white;
+}
+.fotbox button:hover{
+    cursor: pointer;
+    background-color: #92400e;
+}
+.hr{
+    display: flex;
+    background-color: #4e2a13;
+    height: 100px;
+    justify-content: center;
+    border-top: 1px solid rgb(133, 128, 128);
+}

@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>leacture 3</title>
+</head>
+<body>
+      <header>
+      <center style="font-weight: bolder;">
+  &nbsp;  <a href="index.html">Lecture 1</a> | 
+   &nbsp; <a href="day2.html">Lecture 2</a> | 
+   &nbsp; <a href="day3.html">Lecture 3</a> | 
+   &nbsp; <a href="day4.html">Lecture 4</a> | 
+  &nbsp;  <a href="day5.html">Lecture 5</a> | 
+   &nbsp; <a href="day6.html">Lecture 6</a>
+</center>
+<audio src="./them.mp3" controls autoplay></audio>
+        <h1 style="text-align: center;"> HTML Day 02-</h1>
+        
+        
+        <hr>
+        <h1>HTML  LIST& TABLES</h1>
+    </header>
+    <main style="margin-left: 30px;">
+        <h2>HTML Lists</h2>
+         <p>An HTML List allows you to organize data on web pages into an ordered or unordered format to make the information easier to read and visually appealing. HTML Lists are very helpful for creating structured, accessible content in web development.</p>
+        
+         <h2>List Elements (&lt;ul&gt;, &lt;ol&gt;, &lt;li&gt;)</h2>
+         <p>What it is: These tags are used to create lists. This is a perfect example of nesting.</p>
+         <h4>The Tags:</h4>
+         <ul>
+            <li>&lt;ul&gt;: An Unordered List. It creates a bulleted list.</li>
+           <br>
+            <li>&lt;ol&gt;: An Ordered List. It creates a numbered list.</li>
+            <br>
+            <li>&lt;li&gt;:A List Item. Each item in either type of list must be wrapped in an &lt;li&gt; tag.</li>
+         </ul>
+         <h4>The Purpose: To group related items together in a list format.</h4>
+         <h4>Example (Nesting in action):</h4>
+         The &lt;li&gt; elements are nested as children inside the &lt;ul&gt; parent.
+
+        <br>
+<h5>Ingredients</h5>
+<code>
+  &nbsp;&lt;ul&gt;
+<br>
+   &nbsp;&nbsp;  &lt;li&gt;Tea Bag&lt;/li&gt;
+  <br>
+    &nbsp;&nbsp; &lt;li&gt;Water&lt;/li&gt;
+  <br>
+    &nbsp;&nbsp; &lt;li&gt;Sugar&lt;/li&gt;
+  <br>
+    &nbsp;&nbsp;  &lt;li&gt;Milk&lt;/li&gt;
+  <br>
+&nbsp;&lt;/ul&gt;
+<br>
+<br>
+</code>
+ 
+The &lt;li&gt; elements are nested as children inside the &lt;ol&gt; parent.
+<h5>Steps</h5>
+<code>
+  &nbsp;&lt;ol&gt&gt;<br>
+  &nbsp;&nbsp;&lt;li&gt;First, boil the water in a kettle.&lt;/li&gt;<br>
+  &nbsp;&nbsp;&lt;li&gt;Add tea bag, sugar and milk into it&lt;/li&gt;<br>
+  &nbsp;&nbsp;&lt;li&gt;Keep boiling it for 5 minutes &lt;/li&gt;<br>
+  &nbsp;&nbsp;&lt;li&gt;Serve the tea by pouring it into cup&lt;/li&gt;<br>
+&nbsp;&lt;/ol&gt;
+</code>
+
+<h4>Output</h4>
+<img src="tea_recipe_small_bullet.jpg" alt="">
+
+<h2>HTML TABLE</h2>
+<p>The table HTML element represents tabular data—that is, 
+  information presented in a two-dimensional table comprised of 
+  rows and columns of cells containing data.</p>
+<p>An HTML table is defined using the &lt;table&gt; tag. 
+  Inside the &lt;table&gt; tag, the following elements are used:</p>
+<ul>
+  <li>&lt;tr&gt; (Table Row): Defines a row within the table.</li>
+  <br>
+  <li>&lt;th&gt; (Table Header): Defines a header cell within a row, typically displayed in bold and centered.</li>
+  <br>
+  <li>&lt;td&gt; (Table Data): Defines a standard data cell within a row.</li>
+</ul>
+<h3>Example:</h3>
+<h3>CODE</h3>
+<code>
+  &lt;table border="1"&gt;<br>
+ &nbsp; &lt;tr&gt;<br>
+    &nbsp;&nbsp;&nbsp;&lt;th&gt;Name&lt;/th&gt;<br>
+    &nbsp;&nbsp;&nbsp;&lt;th&gt;Age&lt;/th&gt;<br>
+    &nbsp;&nbsp;&nbsp;&lt;th&gt;City&lt;/th&gt;<br>
+  &nbsp;&lt;/tr&gt;<br>
+  &nbsp;&lt;tr&gt;<br>
+    &nbsp;&nbsp;&lt;td&gt;Manish&lt;/td&gt;<br>
+    &nbsp;&nbsp;&lt;td&gt;18&lt;/t&gt;<br>
+    &nbsp;&nbsp;&lt;td&gt;patna&lt;/td&gt;<br>
+  &nbsp;&lt;/tr&gt;<br>
+  &nbsp;&lt;tr&gt;<br>
+    &nbsp;&nbsp;&lt;td&gt;sushil&lt;/td&gt;<br>
+    &nbsp;&nbsp;&lt;td&gt;19&lt;/td&gt;<br>
+    &nbsp;&nbsp;&lt;td&gt;patna&lt;/td&gt;<br>
+  &nbsp;&lt;/tr&gt;<br>
+&lt;/table&gt;<br>
+</code>
+<h3>output</h3>
+<table border="1">
+  <tr>
+    <th>Name</th>
+    <th>Age</th>
+    <th>City</th>
+  </tr>
+  <tr>
+    <td>manish</td>
+    <td>18</td>
+    <td>Patns</td>
+  </tr>
+  <tr>
+    <td>sushil</td>
+    <td>19</td>
+    <td>Patna</td>
+  </tr>
+</table>
+<h3>Additional Elements and Attributes:</h3>
+<ul>
+  <li>&lt;caption&gt;: Provides a caption or title for the table,
+     placed directly after the opening &lt;table&gt; tag.</li>
+  <li>&lt;thead&gt;: Groups the header content of the table.</li>
+  <li>&lt;tbody&gt;: Groups the main body content of the table.</li>
+  <li>&lt;tfoot&gt;: Groups the footer content of the table.</li>
+  <li>rowspan attribute: Allows a cell to span multiple rows</li>
+  <li>rowspan attribute: Allows a cell to span multiple rows</li>
+</ul>
+<h2>The Anchor Tag (&lt;a&gt;):</h2>
+<p>What it is: The Anchor tag is what makes the web "hypertext." It is used to create a hyperlink to another webpage,
+   a file, or a location within the same page</p>
+  <h4>The Tag: &lt;a&gt; </h4>
+  <p>The Purpose: To make text (or an image) clickable, allowing users to navigate. It requires an attribute called href (hypertext reference) to specify the destination URL.</p>
+  <h4>Example</h4>
+  <p>&lt;a&gt; href="https://www.coderarmy.in/">Vist Coder Army&lt;/a&gt;</p>
+<h3>HTML Links - The target Attribute</h3>
+<p>By default, the linked page will be displayed in the current browser window. 
+  To change this, you must specify another target for the link.</p>
+<p>The <span style="color: red;">target</span> attribute specifies where to open the linked document.</p>
+<p>The <span style="color: red;">target</span> attribute can have one of the following values:
+     <ul>
+       <li><span style="color: red;">_self</span> - Default. Opens the document in the same window/tab as it was clicked</li>
+       <br>
+       <li><span style="color: red;">_blank</span> - Opens the document in a new window or tab</li>
+     </ul>
+</p>
+<h2>The Image Tag (&lt;img&gt;)</h2>
+<p>What it is: 
+  The Image tag is a self-closing tag used to
+   embed an image onto your page.</p>
+<h4>The Tag: &lt;img&gt;</h4>
+<p>The Purpose: To display a visual image. It requires two main attributes:
+  <ul>
+    <li>src (source): The path or URL to the image file. This is mandatory.</li>
+    <li>alt (alternative text): A description of the image. This is vital for accessibility (screen readers for the visually impaired will read this out) and for when the image fails to load.</li>
+
+  </ul>
+  <h4>Example:</h4>
+  <p>&lt;img src="https://cdn.britannica.com/16/234216-050-C66F8665/beagle-hound-dog.jpg" height="300px" width="300px" alt="This is Dog Photo"&gt;</p>
+</p>
+</main>
+    <footer>
+        <hr>
+        <p style="text-align: center;">Copyright &copy; All are reversed</p>
+    </footer>
+</body>
+</html>
